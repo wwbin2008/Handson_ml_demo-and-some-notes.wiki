@@ -1,4 +1,4 @@
-Hands-on Machine Learning
+* Hands-on Machine Learning
 
 [[Chapter 3, Classification]]
 
@@ -12,7 +12,7 @@ Hands-on Machine Learning
 
 [[Chapter 8, Dimension reduction]]
 
-Some notes.
+* Some notes.
 
 
 

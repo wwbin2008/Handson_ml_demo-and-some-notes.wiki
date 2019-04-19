@@ -1,4 +1,4 @@
-Some notes.
+Hands-on Machine Learning
 
 [[Chapter 3, Classification]]
 
@@ -11,3 +11,8 @@ Some notes.
 [[Chapter 7, Ensemble learning and random forest]]
 
 [[Chapter 8, Dimension reduction]]
+
+Some notes.
+
+
+

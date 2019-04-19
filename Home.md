@@ -14,5 +14,5 @@
 
 * Some notes.
 
-[[Stratified K-Fold cross-validation ]]
+[[Stratified K-Fold cross-validation, Shuffle-split cross-validation, Nested cross-validation]]
 

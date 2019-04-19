@@ -14,5 +14,5 @@
 
 * Some notes.
 
-
+[[Stratified K-Fold cross-validation ]]
 

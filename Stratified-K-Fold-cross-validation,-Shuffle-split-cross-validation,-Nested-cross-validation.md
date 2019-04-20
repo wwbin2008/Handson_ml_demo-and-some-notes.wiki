@@ -18,11 +18,15 @@ In KFold, during each round you will use one fold as the test set and all the re
 
 * Nested Cross-validation
 
-Nested 𝑘-fold cross validation: Have 2 loops. For every 𝑖 above, we have a 𝑘-fold cross validation nested inside.
+Nested 𝑘-fold cross validation: Have 2 loops. For every 𝑖 above, we have a 𝑘-fold cross validation nested inside. Nested cross-validation is used to avoid optimistically biased estimates of performance that result from using the same cross-validation to set the values of the hyper-parameters of the model (e.g. the regularisation parameter, 𝐶, and kernel parameters of an SVM) and performance estimation.
+
+The reasons for the bias with illustrative examples and experimental evaluation can be found in the paper, but essentially the point is that if the performance evaluation criterion is used in any way to make choices about the model, then those choices are based on (i) genuine improvements in generalisation performance and (ii) the statistical peculiarities of the particular sample of data on which the performance evaluation criterion is evaluated. In other words, the bias arises because it is possible (all too easy) to over-fit the cross-validation error when tuning the hyper-parameters.
 
 In your case, when you split the data into 2 folds and perform two different tasks on each fold, you are not doing cross validation. The key thing to remember that whatever you want to do, you have perform it independently for every 𝑖∈[1;𝑘].
 
 Thus, in your case, the correct way should be:
 
 In the inner loop, you select best hyper-parameters by subsequently using different hyper-params to train model on the inner training folds and test on the inner testing fold. Then use the best models selected in the inner loop to test on the outer loop. The average results of the outer loop is the estimated performance of your model.
+
+https://stats.stackexchange.com/questions/65128/nested-cross-validation-for-model-selection
 

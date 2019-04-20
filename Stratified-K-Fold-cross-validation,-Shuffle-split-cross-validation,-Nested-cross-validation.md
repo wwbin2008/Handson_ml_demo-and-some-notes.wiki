@@ -30,5 +30,7 @@ Thus, in your case, the correct way should be:
 
 In the inner loop, you select best hyper-parameters by subsequently using different hyper-params to train model on the inner training folds and test on the inner testing fold. Then use the best models selected in the inner loop to test on the outer loop. The average results of the outer loop is the estimated performance of your model.
 
-https://stats.stackexchange.com/questions/65128/nested-cross-validation-for-model-selection
+[Nested cross validation for model selection
+](https://stats.stackexchange.com/questions/65128/nested-cross-validation-for-model-selection)
 
+[Detailed implementation of nested CV](https://weina.me/nested-cross-validation/)
